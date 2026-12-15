@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1F2329"
+    android:orientation="vertical"
+    android:paddingLeft="6dp"
+    android:paddingTop="10dp"
+    android:paddingRight="6dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/ime_ready"
+        android:textColor="#CFD8DC"
+        android:textSize="14sp" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="10dp"
+        android:paddingBottom="12dp">
+
+        <ImageButton
+            android:id="@+id/mic"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_gravity="center"
+            android:background="@drawable/mic_bg"
+            android:backgroundTint="#1565C0"
+            android:contentDescription="@string/ime_ready"
+            android:scaleType="center"
+            android:src="@drawable/ic_mic" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView android:id="@+id/keySwitch" style="@style/ImeKey" android:text="⌨" android:contentDescription="キーボード切替" />
+        <TextView android:id="@+id/keyComma" style="@style/ImeKey" android:text="、" />
+        <TextView android:id="@+id/keySpace" style="@style/ImeKey" android:layout_weight="2" android:text="␣" android:contentDescription="スペース" />
+        <TextView android:id="@+id/keyPeriod" style="@style/ImeKey" android:text="。" />
+        <TextView android:id="@+id/keyDelete" style="@style/ImeKey" android:text="⌫" android:contentDescription="削除" />
+        <TextView android:id="@+id/keyEnter" style="@style/ImeKey" android:text="⏎" android:contentDescription="改行" />
+    </LinearLayout>
+</LinearLayout>

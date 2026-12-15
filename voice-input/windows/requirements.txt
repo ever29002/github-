@@ -1,0 +1,7 @@
+sherpa-onnx>=1.12
+numpy
+sounddevice
+pynput
+pyperclip
+pystray
+Pillow
